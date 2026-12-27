@@ -1,0 +1,6 @@
+transformers==4.57.1
+tokenizers==0.22.2
+sentencepiece==0.2.1
+emoji==2.14.1
+numpy>=1.26,<3
+scikit-learn==1.8.0

@@ -1,0 +1,122 @@
+{
+  "t5_small": {
+    "train": {
+      "unknown_input_rows": 0,
+      "unknown_target_rows": 0,
+      "rows": 11627,
+      "input_max_tokens": 37,
+      "target_max_tokens": 43,
+      "input_p95_tokens": 28.0,
+      "target_p95_tokens": 25.0,
+      "truncated_inputs": 0,
+      "truncated_targets": 0
+    },
+    "validation": {
+      "unknown_input_rows": 0,
+      "unknown_target_rows": 0,
+      "rows": 1619,
+      "input_max_tokens": 35,
+      "target_max_tokens": 37,
+      "input_p95_tokens": 28.0,
+      "target_p95_tokens": 26.0,
+      "truncated_inputs": 0,
+      "truncated_targets": 0
+    },
+    "test": {
+      "unknown_input_rows": 0,
+      "unknown_target_rows": 0,
+      "rows": 1526,
+      "input_max_tokens": 37,
+      "target_max_tokens": 43,
+      "input_p95_tokens": 28.0,
+      "target_p95_tokens": 26.0,
+      "truncated_inputs": 0,
+      "truncated_targets": 0
+    },
+    "checkpoint": "google-t5/t5-small",
+    "prefix": "rewrite slang into standard English: ",
+    "input_limit": 128,
+    "target_limit": 128,
+    "dynamic_padding": true,
+    "label_padding_id": -100,
+    "tokenizer_revision": null,
+    "padding_example_shapes": {
+      "input_ids": [
+        2,
+        37
+      ],
+      "attention_mask": [
+        2,
+        37
+      ],
+      "labels": [
+        2,
+        43
+      ]
+    }
+  },
+  "bart_base": {
+    "train": {
+      "unknown_input_rows": 0,
+      "unknown_target_rows": 0,
+      "rows": 11627,
+      "input_max_tokens": 22,
+      "target_max_tokens": 40,
+      "input_p95_tokens": 16.0,
+      "target_p95_tokens": 25.0,
+      "truncated_inputs": 0,
+      "truncated_targets": 0
+    },
+    "validation": {
+      "unknown_input_rows": 0,
+      "unknown_target_rows": 0,
+      "rows": 1619,
+      "input_max_tokens": 22,
+      "target_max_tokens": 36,
+      "input_p95_tokens": 16.0,
+      "target_p95_tokens": 25.0,
+      "truncated_inputs": 0,
+      "truncated_targets": 0
+    },
+    "test": {
+      "unknown_input_rows": 0,
+      "unknown_target_rows": 0,
+      "rows": 1526,
+      "input_max_tokens": 22,
+      "target_max_tokens": 39,
+      "input_p95_tokens": 17.0,
+      "target_p95_tokens": 25.0,
+      "truncated_inputs": 0,
+      "truncated_targets": 0
+    },
+    "checkpoint": "facebook/bart-base",
+    "prefix": "",
+    "input_limit": 128,
+    "target_limit": 128,
+    "dynamic_padding": true,
+    "label_padding_id": -100,
+    "tokenizer_revision": null,
+    "padding_example_shapes": {
+      "input_ids": [
+        2,
+        14
+      ],
+      "attention_mask": [
+        2,
+        14
+      ],
+      "labels": [
+        2,
+        40
+      ]
+    }
+  },
+  "versions": {
+    "transformers": "4.57.1",
+    "tokenizers": "0.22.2",
+    "sentencepiece": "0.2.1",
+    "numpy": "2.5.4",
+    "scikit-learn": "1.8.0",
+    "emoji": "2.14.1"
+  }
+}

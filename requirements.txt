@@ -1,0 +1,14 @@
+# Install a CUDA-compatible PyTorch build separately for your GPU environment.
+transformers==4.57.1
+datasets==4.0.0
+accelerate==1.10.1
+sacrebleu==2.5.1
+sentencepiece==0.2.1
+emoji==2.14.1
+bert-score==0.3.13
+librosa>=0.10.2
+gdown>=6,<7
+pandas
+numpy
+scikit-learn
+ipython

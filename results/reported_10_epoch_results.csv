@@ -1,0 +1,3 @@
+model,training_epochs,validation_sacrebleu,validation_chrf,parameters,test_sacrebleu,test_chrf,test_loss,evaluation_wall_seconds,bertscore_f1,bertscore_model
+t5_small,10,88.64306604,91.7846724,60506624,88.69533747,91.62162747,0.2876068056,188.7351308,0.9769307375,distilbert-base-uncased
+bart_base,10,89.62390617,92.68378719,139420416,88.95259704,91.86548099,0.2204784453,190.7498271,0.9797127247,distilbert-base-uncased

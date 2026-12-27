@@ -1,0 +1,51 @@
+{
+  "row_id": "row_00001",
+  "checkpoint": "facebook/bart-base",
+  "input_text": "That person has cringe today.",
+  "model_input": "That person has cringe today.",
+  "target_text": "That person is acting embarrassingly today.",
+  "input_tokens": [
+    "<s>",
+    "That",
+    "Ġperson",
+    "Ġhas",
+    "Ġcringe",
+    "Ġtoday",
+    ".",
+    "</s>"
+  ],
+  "input_ids": [
+    0,
+    1711,
+    621,
+    34,
+    37393,
+    452,
+    4,
+    2
+  ],
+  "attention_mask": [
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1,
+    1
+  ],
+  "labels": [
+    0,
+    1711,
+    621,
+    16,
+    3501,
+    31312,
+    7790,
+    452,
+    4,
+    2
+  ],
+  "decoded_input": "That person has cringe today.",
+  "decoded_target": "That person is acting embarrassingly today."
+}

@@ -1,0 +1,42 @@
+{
+  "input_sha256": "17893f852aa5e4be74a041d1a752b77ba68323ea0e8bc96a1b9c5ddcbc0211b1",
+  "input_rows": 14772,
+  "retained_rows": 14772,
+  "exact_pairs_removed": 0,
+  "normalized_cells": 21,
+  "empty_fields": 0,
+  "emoji_handling": "Replace emojis with literal English names for both models; preserve originals in normalization_changes.json.",
+  "seed": 42,
+  "groups": 7212,
+  "largest_group_rows": 102,
+  "splits": {
+    "train": {
+      "rows": 11627,
+      "percent": 78.71
+    },
+    "validation": {
+      "rows": 1619,
+      "percent": 10.96
+    },
+    "test": {
+      "rows": 1526,
+      "percent": 10.33
+    }
+  },
+  "multiple_target_inputs": 10,
+  "leakage_checks": {
+    "train_vs_validation": {
+      "shared_groups": 0,
+      "shared_normalized_inputs": 0
+    },
+    "train_vs_test": {
+      "shared_groups": 0,
+      "shared_normalized_inputs": 0
+    },
+    "validation_vs_test": {
+      "shared_groups": 0,
+      "shared_normalized_inputs": 0
+    }
+  },
+  "grouping_limit": "Exact normalized inputs and exact masked templates only; residual near duplicates require review."
+}

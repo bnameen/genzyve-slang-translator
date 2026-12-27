@@ -1,0 +1,20 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+GenZyve_runs/
+checkpoints/
+best_model/
+tokenized/
+prepared_run/
+*.safetensors
+*.pt
+*.pth
+*.bin
+*.download
+# Experiment data supplied by the runner. The earlier reference CSV is tracked separately.
+/data/
